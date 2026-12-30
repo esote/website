@@ -7,3 +7,18 @@
 
 /dl/key.asc
 	Content-Type: text/plain; charset=utf-8
+
+/dl/transition.txt
+	Content-Type: text/plain; charset=utf-8
+
+/dl/transition.txt.v4.asc
+	Content-Type: text/plain; charset=utf-8
+
+/dl/transition.txt.v6.asc
+	Content-Type: text/plain; charset=utf-8
+
+/.well-known/openpgpkey/*
+	Access-Control-Allow-Origin: *
+
+/.well-known/openpgpkey/hu/*
+	Content-Type: application/octet-stream

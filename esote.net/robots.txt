@@ -1,4 +1,5 @@
 User-Agent: *
+Disallow: /.well-known/
 Disallow: /404
 Disallow: /css/
 Disallow: /dl/

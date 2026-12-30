@@ -1,0 +1,10 @@
+Date: 2026-12-29
+Identity: Esote <pgp@esote.net>
+
+Transitioning to a post-quantum OpenPGP v6 key (ML-DSA-87+Ed448 / ML-KEM-1024+X448).
+Any other previously associated emails are no longer used or owned.
+The old v4 key remains active only for platforms without v6 support.
+
+Old key (v4): D703 1603 B88C E299 8A0D 48FB A14E 6440 8F3C C2F2
+New key (v6): A5BC 3D20 58CE A45E 13C0 3694 65A1 36B0 A561 FA5E 3B0A 6830 5CC7 AEC2 CE1A 9361
+Public key:   https://esote.net/dl/key.asc
