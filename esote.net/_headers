@@ -2,19 +2,9 @@
 	X-Frame-Options: DENY
 	X-Content-Type-Options: nosniff
 	Referrer-Policy: no-referrer
-	Content-Security-Policy: base-uri 'self'; default-src 'none'; style-src 'self'; img-src 'self'
-	X-XSS-Protection: 1; mode=block
+	Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
-/dl/key.asc
-	Content-Type: text/plain; charset=utf-8
-
-/dl/transition.txt
-	Content-Type: text/plain; charset=utf-8
-
-/dl/transition.txt.v4.asc
-	Content-Type: text/plain; charset=utf-8
-
-/dl/transition.txt.v6.asc
+/dl/*
 	Content-Type: text/plain; charset=utf-8
 
 /.well-known/openpgpkey/*
